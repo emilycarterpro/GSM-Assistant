@@ -1,0 +1,5 @@
+flask
+twilio
+psycopg2-binary
+langdetect
+sentence-transformers
